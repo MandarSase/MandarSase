@@ -1,10 +1,10 @@
-<h1 align="center">Hi 👋, I'm Mandar Sase</h1>
+<h1 align="center">Hi , I'm Mandar Sase</h1>
 
 <h3 align="center">AI • Computer Vision • AR/VR • Machine Learning</h3>
 
 <p align="center">
-🎓 Final Year Engineering Student<br>
-🚀 Building impactful solutions that solve real-world problems
+ Final Year Engineering Student<br>
+ Building impactful solutions that solve real-world problems
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ---
 
-## 🏆 LeetCode
+##  LeetCode
 
 
 
@@ -29,7 +29,7 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=MandarSase&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -43,7 +43,7 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 ---
 
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,cpp,java,pytorch,tensorflow,opencv,react,nodejs,git,github,linux,vscode" />
@@ -51,7 +51,7 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 * Advanced Computer Vision
 * Multimodal AI Systems
@@ -60,7 +60,7 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 
 ---
 
-## 📈 Contribution Graph
+##  Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MandarSase&theme=tokyo-night&hide_border=true" />
@@ -68,7 +68,7 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 <p align="center">
   <a href="https://leetcode.com/u/MandarSase0701/">
