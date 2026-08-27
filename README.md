@@ -54,6 +54,7 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 ##  Currently Learning
 
 * Advanced Computer Vision
+* Parallel Computing
 * Multimodal AI Systems
 * AR/VR Development
 * Large Language Models
