@@ -78,5 +78,5 @@ Consistently solving Data Structures & Algorithms problems and participating in 
 </p>
 
 <p align="center">
-⭐ Always excited to work on impactful AI, Computer Vision, and AR projects.
+ Always excited to work on impactful AI, Computer Vision, and AR projects.
 </p>
